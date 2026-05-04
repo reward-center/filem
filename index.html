@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-F3LEC2EK4M"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-F3LEC2EK4M');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reward Program</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background: #f0f2f5; color: #1c1e21; }
+        .container { width: 100%; max-width: 480px; margin: 0 auto; background: #fff; min-height: 100vh; text-align: center; display: flex; flex-direction: column; }
+        .banner { background: #28a745; color: #fff; padding: 12px; font-weight: bold; font-size: 14px; letter-spacing: 1px; }
+        .img-box { padding: 15px; }
+        .img-box img { max-width: 85%; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .content { padding: 20px; flex-grow: 1; }
+        h1 { font-size: 24px; color: #d93025; margin-bottom: 10px; }
+        .steps { text-align: left; background: #f8f9fa; padding: 15px; border-radius: 10px; margin: 20px 0; font-size: 14px; border: 1px solid #eee; line-height: 1.6; }
+        
+        /* Gaya Tombol */
+        .btn { display: block; text-decoration: none; padding: 16px; font-weight: bold; border-radius: 30px; margin-bottom: 15px; transition: 0.3s; font-size: 16px; }
+        .btn-yellow { background: #ffcc00; color: #000; box-shadow: 0 4px #ccaa00; }
+        .btn-blue { background: #007bff; color: #fff; box-shadow: 0 4px #0056b3; }
+        .btn:active { transform: translateY(2px); box-shadow: none; }
+        
+        .limit-text { font-size: 13px; color: #d93025; font-weight: bold; margin-bottom: 15px; }
+        .footer { padding: 25px; font-size: 12px; color: #999; border-top: 1px solid #eee; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div id="banner" class="banner">100% VERIFIED & LEGAL</div>
+
+    <div class="img-box">
+        <img src="https://www.image2url.com/r2/default/images/1777922657564-3fc41af8-2648-42d9-9c35-44c7085166f0.png" alt="Reward">
+    </div>
+
+    <div class="content">
+        <h1 id="title">Congratulations!</h1>
+        <p id="sub-title">Select your prize and complete the steps to claim.</p>
+        
+        <div id="limit" class="limit-text">UNLIMITED ACCESS</div>
+
+        <div class="steps">
+            <b id="step-head">Instructions:</b>
+            <div id="step-list">
+                1. Follow @drelylio.packhunt<br>
+                2. Subscribe YouTube DrelyLioPackHunters<br>
+                3. Complete the task below.
+            </div>
+        </div>
+
+        <!-- Tombol 1: Tanpa Batas -->
+        <a href="https://appchecker.space/cl/i/271x3k" class="btn btn-yellow" id="btn-unlimit">CONTINUE (UNLIMITED)</a>
+        
+        <!-- Tombol 2: Akses 3 Hari -->
+        <a href="https://omg10.com/4/10789659" class="btn btn-blue" id="btn-3day">3-DAY ACCESS</a>
+    </div>
+
+    <div class="footer">
+        © 2026 Global Reward System
+    </div>
+</div>
+
+<script>
+    const translations = {
+        'id': {
+            banner: '✓ 100% TERVERIFIKASI & LEGAL',
+            title: 'Selamat! Anda Menang',
+            sub: 'Silakan pilih hadiah dan selesaikan langkahnya.',
+            limit: 'AKSES TANPA BATAS',
+            stepHead: 'Petunjuk:',
+            stepList: '1. Ikuti @drelylio.packhunt<br>2. Ikuti YouTube DrelyLioPackHunters<br>3. Selesaikan tugas di bawah ini.',
+            btnUnlimit: 'LANJUTKAN (TANPA BATAS)',
+            btn3Day: 'AKSES 3 HARI'
+        },
+        'jv': { // Bahasa Jawa
+            banner: '✓ 100% TERVERIFIKASI & LEGAL',
+            title: 'Slamet! Sampeyan Menang',
+            sub: 'Mangga pilih hadiah lan rampungke carane.',
+            limit: 'AKSES TANPA BATAS',
+            stepHead: 'Pituduh:',
+            stepList: '1. Melu @drelylio.packhunt<br>2. Melu YouTube DrelyLioPackHunters<br>3. Rampungke tugas neng ngisor iki.',
+            btnUnlimit: 'TERUSKE (TANPA BATAS)',
+            btn3Day: 'AKSES 3 DINO'
+        },
+        'de': {
+            banner: '✓ 100% VERIFIZIERT & LEGAL',
+            title: 'Herzlichen Glückwunsch!',
+            sub: 'Wählen Sie Ihren Preis und folgen Sie den Schritten.',
+            limit: 'UNBEGRENZTER ZUGRIFF',
+            stepHead: 'Anweisungen:',
+            stepList: '1. Folgen @drelylio.packhunt<br>2. YouTube abonnieren: DrelyLioPackHunters<br>3. Aufgabe unten abschließen.',
+            btnUnlimit: 'WEITER (UNBEGRENZT)',
+            btn3Day: '3-TAGE ZUGRIFF'
+        },
+        'en': {
+            banner: '✓ 100% VERIFIED & LEGAL',
+            title: 'Congratulations!',
+            sub: 'Select your prize and complete the steps to claim.',
+            limit: 'UNLIMITED ACCESS',
+            stepHead: 'Instructions:',
+            stepList: '1. Follow @drelylio.packhunt<br>2. Subscribe YouTube DrelyLioPackHunters<br>3. Complete the task below.',
+            btnUnlimit: 'CONTINUE (UNLIMITED)',
+            btn3Day: '3-DAY ACCESS'
+        }
+    };
+
+    function setLanguage() {
+        let lang = navigator.language || navigator.userLanguage;
+        lang = lang.split('-')[0]; 
+
+        const selected = translations[lang] || translations['en'];
+
+        document.getElementById('banner').innerText = selected.banner;
+        document.getElementById('title').innerText = selected.title;
+        document.getElementById('sub-title').innerText = selected.sub;
+        document.getElementById('limit').innerText = selected.limit;
+        document.getElementById('step-head').innerText = selected.stepHead;
+        document.getElementById('step-list').innerHTML = selected.stepList;
+        document.getElementById('btn-unlimit').innerText = selected.btnUnlimit;
+        document.getElementById('btn-3day').innerText = selected.btn3Day;
+    }
+
+    window.onload = setLanguage;
+</script>
+
+</body>
+</html>
